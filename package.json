@@ -1,6 +1,6 @@
 {
   "name": "vscode-defang",
-  "displayName": "Defang",
+  "displayName": "Indicator Defang",
   "description": "Defang and refang malicious indicators (IPv4, domains, URLs) for safe sharing",
   "version": "0.0.1",
   "publisher": "jakewarren",
